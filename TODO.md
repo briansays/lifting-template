@@ -1,5 +1,7 @@
 # TODO
-
+- Optimize for google sheets
+- Revise CoachWorkbook as needed
+- Maintain version consistency between Athlete and Coach workbooks 
 - Update RPE table to go to 15 reps and down to 4 RPE 
 - New function in Athlete spreadsheet to reset training and logged athlete data 
 - Remove frozen panes
